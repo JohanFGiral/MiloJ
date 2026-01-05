@@ -1,0 +1,66 @@
+html, body {
+    margin: 0;
+    min-height: 100vh;
+}
+
+body {
+    background-image: url("get.webp");
+    background-color: black;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.block {
+    width: 100%;
+    max-width: 700px;        
+    padding: 30px;
+    margin: 20px;
+
+    color: black;
+    border-radius: 30px;
+    background-color: rgba(240, 248, 255, 0.671);
+
+    box-shadow:
+        0 0 10px rgb(255, 255, 255),
+        0 0 20px rgb(32, 32, 32);
+}
+
+/* TEXTO */
+#tittle {
+    text-align: center;
+}
+
+#counter {
+    text-align: center;
+    margin-top: 20px;
+	margin-bottom: 20px;
+	padding:10px;
+	color:aliceblue;
+	background-color: black;
+	border-radius: 20px;
+}
+
+/* 📱 AJUSTES PARA MÓVIL */
+@media (max-width: 576px) {
+    .block {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h4 {
+        font-size: 1rem;
+    }
+
+    #temp {
+        font-size: 2rem;
+    }
+}
